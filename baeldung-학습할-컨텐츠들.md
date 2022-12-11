@@ -1,3 +1,9 @@
+- spring-boot : https://www.baeldung.com/category/spring/spring-boot
+- spring-core-basics : https://www.baeldung.com/category/spring/tag/spring-core-basics
+- spring-annotations : https://www.baeldung.com/category/spring/tag/spring-annotations
+- boot-basics : https://www.baeldung.com/category/spring/tag/boot-basics
+- spring5 : https://www.baeldung.com/category/spring/tag/spring-5
+
 ## SpringBoot
 
 ### (1) configurations
