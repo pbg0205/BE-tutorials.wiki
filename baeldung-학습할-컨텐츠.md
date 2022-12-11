@@ -1,3 +1,10 @@
+baeldung-linux : https://www.baeldung.com/linux/full_archive
+baeldung-cs : https://www.baeldung.com/cs/full_archive
+baeldung-kotlin : https://www.baeldung.com/kotlin/full_archive
+
+<br>
+
+`spring baeldung`
 - spring-boot : https://www.baeldung.com/category/spring/spring-boot
 - spring-core-basics : https://www.baeldung.com/category/spring/tag/spring-core-basics
 - spring-annotations : https://www.baeldung.com/category/spring/tag/spring-annotations
