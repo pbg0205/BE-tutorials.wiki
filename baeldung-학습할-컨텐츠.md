@@ -1,6 +1,6 @@
-baeldung-linux : https://www.baeldung.com/linux/full_archive
-baeldung-cs : https://www.baeldung.com/cs/full_archive
-baeldung-kotlin : https://www.baeldung.com/kotlin/full_archive
+- baeldung-linux : https://www.baeldung.com/linux/full_archive
+- baeldung-cs : https://www.baeldung.com/cs/full_archive
+- baeldung-kotlin : https://www.baeldung.com/kotlin/full_archive
 
 <br>
 
