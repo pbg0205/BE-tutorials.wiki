@@ -1,2 +1,3 @@
 - spring docs : https://docs.spring.io/spring-framework/docs/current/reference/html/
 - jenkins user documents : https://www.jenkins.io/doc/
+- MySQL 5.7 Reference Manual : https://dev.mysql.com/doc/refman/5.7/en/
