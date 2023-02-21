@@ -5,6 +5,7 @@
 ## 참고
 - [ ] spring.active.profiles 여러 값 설정 시, 빈칸없이 추가하기 (빈칸 있으면 에러)
 - [ ] 업데이트 프로세스 검토하기
+- [ ] 멀티 마스터 구조에서 db 동기화 시, insertable  = false, updatable = false 로 변경
 
 ## To-Do-List
 
