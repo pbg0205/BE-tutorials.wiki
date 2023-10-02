@@ -18,3 +18,7 @@
 ## virtual thread in java
 
 - [ ] [[oracle] Virtual Threads](https://docs.oracle.com/en/java/javase/21/core/virtual-threads.html#GUID-265B55B7-F330-46E2-BCF0-9FFD8A5A15B3)
+
+## acceptance test
+
+- [ ] [[망나니 개발자] [Spring] @SpringBootTest의 테스트 격리시키기(TestExecutionListener), @Transactional로 롤백되지 않는 이유](https://mangkyu.tistory.com/264)
