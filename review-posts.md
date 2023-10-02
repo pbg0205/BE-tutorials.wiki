@@ -11,6 +11,7 @@
 - [ ] [[project reactor] reactor learn](https://projectreactor.io/learn)
 - [ ] [[kakao tech] 사용하면서 알게 된 Reactor, 예제 코드로 살펴보기](https://tech.kakao.com/2018/05/29/reactor-programming/)
 - [ ] [[naver d2] flatMap만 사용하기는 그만! Reactor 오퍼레이터 파헤치기](https://d2.naver.com/helloworld/2771091)
+- [ ] [[우아한 기술블로그] [배민스토어] 우리만의 자유로운 WebFlux Practices](https://techblog.woowahan.com/12903/)
 
 <br>
 
